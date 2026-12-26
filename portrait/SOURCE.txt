@@ -1,0 +1,7 @@
+Persona: Frida Kahlo
+Primary portrait: portrait/avatar.png
+Format: Static PNG (png)
+Animated: false
+Bytes: 1022356
+SHA-256: 5748a2388ff5637fbece51d55f685a2e97e7e71b5b0250c7c988dafb40c0e8b7
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.
